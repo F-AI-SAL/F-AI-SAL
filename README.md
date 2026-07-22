@@ -7,6 +7,7 @@
 
 <p align="center">
   <a href="mailto:islammdfaisalal@gmail.com"><img src="https://img.shields.io/badge/Email-islammdfaisalal%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://faisal-portfolio-pink.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Explore_in_3D-1F6D52?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/md-faisal-al-islam-21724b280"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://github.com/F-AI-SAL"><img src="https://img.shields.io/badge/GitHub-F--AI--SAL-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
@@ -63,6 +64,19 @@ I'm a self-driven full-stack developer who ships end-to-end products — from da
 ---
 
 ### 📦 Featured Projects
+
+#### 🧭 [The Lost Expedition](https://faisal-portfolio-pink.vercel.app) — my portfolio, as a place you walk through
+Instead of a scrolling page, a sunlit 3D valley you explore. Five carved gateways hold the
+projects below; six relics hold the engineering results, three of them buried under mounds
+you dig up with a shovel.
+
+- **Stack:** Next.js 16 · React 19 · react-three-fiber / three.js · Tailwind v4
+- Procedural everything — terrain, canopy, ruins and textures are generated at runtime, so
+  the site ships no 3D models and no image files
+- 2,600 grass blades sway in a vertex-shader breeze; one shadow-casting sun keeps it at 60fps
+- Walk with WASD or the on-screen stick, drag to look
+
+**[▶ Enter the valley](https://faisal-portfolio-pink.vercel.app)**
 
 #### 🛒 Izzebuy — Cross-border Wholesale B2B Commerce
 A production marketplace that lets Bangladeshi buyers source directly from Chinese wholesale suppliers.
@@ -126,5 +140,6 @@ A marketing site for a Dhaka beauty parlor, built to actually convert ad traffic
 
 - 📧 **Email:** [islammdfaisalal@gmail.com](mailto:islammdfaisalal@gmail.com)
 - 💼 **LinkedIn:** [md-faisal-al-islam](https://www.linkedin.com/in/md-faisal-al-islam-21724b280)
+- 🌐 **Portfolio:** [faisal-portfolio-pink.vercel.app](https://faisal-portfolio-pink.vercel.app)
 
 <p align="center"><i>Open to freelance and contract work on full-stack product builds.</i></p>
